@@ -1,7 +1,7 @@
 # 🏥 Healthcare Patient Wait List Dashboard
 > An end-to-end Power BI dashboard analyzing patient wait lists across Irish hospitals (2018–2021)
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](<لقطة شاشة 2026-04-13 122028.png>)
 
 ---
 
@@ -43,14 +43,14 @@ The dashboard provides healthcare administrators and analysts with actionable in
 
 | File | Description | Rows |
 |------|-------------|------|
-| `Op_WL_2018.csv` | Outpatient Wait List 2018 | ~83K |
-| `Op_WL_2019.csv` | Outpatient Wait List 2019 | ~80K |
-| `Op_WL_2020.csv` | Outpatient Wait List 2020 | ~85K |
-| `Op_WL_2021.csv` | Outpatient Wait List 2021 | ~23K |
-| `IN_WL_2018.csv` | Inpatient Wait List 2018 | ~55K |
-| `IN_WL_2019.csv` | Inpatient Wait List 2019 | ~52K |
-| `IN_WL_2020.csv` | Inpatient Wait List 2020 | ~58K |
-| `IN_WL_2021.csv` | Inpatient Wait List 2021 | ~16K |
+| `Op_WL 2018.csv` | Outpatient Wait List 2018 | ~83K |
+| `Op_WL 2019.csv` | Outpatient Wait List 2019 | ~80K |
+| `Op_WL 2020.csv` | Outpatient Wait List 2020 | ~85K |
+| `Op_WL 2021.csv` | Outpatient Wait List 2021 | ~23K |
+| `IN_WL 2018.csv` | Inpatient Wait List 2018 | ~55K |
+| `IN_WL 2019.csv` | Inpatient Wait List 2019 | ~52K |
+| `IN_WL 2020.csv` | Inpatient Wait List 2020 | ~58K |
+| `IN_WL 2021.csv` | Inpatient Wait List 2021 | ~16K |
 | `Mapping_Specialty.csv` | Specialty to Group mapping | 78 |
 
 **Total Records: ~452,000 rows**
@@ -127,8 +127,8 @@ Median Wait List = MEDIAN(All_data[Total])
 ## 🚀 How to Use
 
 1. Clone or download this repository
-2. Open `Healthcare_WaitList.pbix` in Power BI Desktop
-3. Update the data source path to your local CSV folder
+2. In Power BI Desktop, load the CSV files with the **Folder connector**
+3. Apply the transformation steps and DAX measures described above
 4. Refresh the data
 
 ---
@@ -137,17 +137,9 @@ Median Wait List = MEDIAN(All_data[Total])
 
 ```
 📦 Healthcare-Patient-WaitList-Dashboard
- ┣ 📂 Data
- ┃ ┣ 📄 Op_WL_2018.csv
- ┃ ┣ 📄 Op_WL_2019.csv
- ┃ ┣ 📄 Op_WL_2020.csv
- ┃ ┣ 📄 Op_WL_2021.csv
- ┃ ┣ 📄 IN_WL_2018.csv
- ┃ ┣ 📄 IN_WL_2019.csv
- ┃ ┣ 📄 IN_WL_2020.csv
- ┃ ┣ 📄 IN_WL_2021.csv
- ┃ ┗ 📄 Mapping_Specialty.csv
- ┣ 📂 Screenshots
- ┃ ┗ 📄 dashboard_preview.png
+ ┣ 📄 Op_WL 2018.csv … Op_WL 2021.csv   Outpatient wait lists
+ ┣ 📄 IN_WL 2018.csv … IN_WL 2021.csv   Inpatient wait lists
+ ┣ 📄 Mapping_Specialty.csv              Specialty to group mapping
+ ┣ 🖼️ لقطة شاشة 2026-04-13 122028.png    Dashboard screenshot
  ┗ 📄 README.md
-
+```
